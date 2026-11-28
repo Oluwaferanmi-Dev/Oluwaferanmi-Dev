@@ -13,7 +13,7 @@ I turn ideas into useful digital products — from polished web experiences to m
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Oluwaferanmi-Dev/Portfolio)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Oluwaferanmi-Dev)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/caleb_fo)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/feranmi_sys)
 
 </div>
 
@@ -33,11 +33,8 @@ I turn ideas into useful digital products — from polished web experiences to m
 | Project | What it is |
 | --- | --- |
 | [YRDLY](https://yrdly.ng) | A community and business platform with web and mobile experiences |
+| [Farrah Tutors](https://github.com/Oluwaferanmi-Dev/Farrahtutors) | An education and tutoring platform |
 | [Leansite AI](https://getleansite.com) | An AI-powered product for creating and improving online presence |
-| [Monexus](https://github.com/Oluwaferanmi-Dev/monexus) | A product currently in my build portfolio |
-| [Tikketsu](https://github.com/Oluwaferanmi-Dev/Tikketsu) | A ticketing project in my portfolio |
-
-*More experiments, client work, and product builds live across my repositories.*
 
 ## 🧰 My toolbox
 
@@ -82,7 +79,7 @@ I turn ideas into useful digital products — from polished web experiences to m
 
 Have an interesting idea, a product to build, or an opportunity to collaborate?
 
-- **X:** [@caleb_fo](https://twitter.com/caleb_fo)
+- **X:** [@feranmi_sys](https://x.com/feranmi_sys)
 - **GitHub:** [@Oluwaferanmi-Dev](https://github.com/Oluwaferanmi-Dev)
 
 ---
