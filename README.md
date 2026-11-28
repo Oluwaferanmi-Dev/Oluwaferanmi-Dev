@@ -33,7 +33,7 @@ I turn ideas into useful digital products — from polished web experiences to m
 | Project | What it is |
 | --- | --- |
 | [YRDLY](https://yrdly.ng) | A community and business platform with web and mobile experiences |
-| [Farrah Tutors](https://github.com/Oluwaferanmi-Dev/Farrahtutors) | An education and tutoring platform |
+| [Farrah Tutors](https://www.farrahtutors.com/) | An education and tutoring platform |
 | [Leansite AI](https://getleansite.com) | An AI-powered product for creating and improving online presence |
 
 ## 🧰 My toolbox
